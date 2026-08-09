@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Manoj S Portfolio</title>
+  <!-- React and Babel CDN -->
+  <script src="https://unpkg.com/react@17/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@17/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin: 5px 0;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+    .skills, .soft-skills {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .skills div, .soft-skills div {
+      background: #ecf0f1;
+      margin: 5px;
+      padding: 10px 15px;
+      border-radius: 5px;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 20px;
+    }
+    button {
+      background: #2c3e50;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #1a252f;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const App = () => {
+      const [showContact, setShowContact] = React.useState(false);
+
+      return (
+        <div>
+          <header>
+            <h1>Manoj S</h1>
+            <p>📞 95438 77257 | ✉️ ajaypadhu4@gmail.com | 📍 Tenkasi</p>
+            <p><a href="https://www.linkedin.com/in/manoj-s-" target="_blank" style={{color:"#fff"}}>LinkedIn Profile</a></p>
+          </header>
+
+          <nav>
+            <a href="#objective">Objective</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#internships">Internships</a>
+            <a href="#certifications">Certifications</a>
+          </nav>
+
+          <section id="objective">
+            <h2>Objective</h2>
+            <p>
+              Motivated final-year Computer Science and Engineering student seeking an opportunity to apply my skills in software development, data science, and backend systems. Passionate about building real-world applications using modern technologies like Python, React, and Cloud services.
+            </p>
+          </section>
+
+          <section id="education">
+            <h2>Education</h2>
+            <ul>
+              <li><strong>SSLC</strong>, M.M Higher Secondary School, Idaikal, Tenkasi (2020) | Pass</li>
+              <li><strong>HSC</strong>, M.M Higher Secondary School, Idaikal, Tenkasi (2023) | 65%</li>
+              <li><strong>B.E - Computer Science and Engineering</strong>, Narayanaguru College of Engineering, Kanyakumari (2027)</li>
+            </ul>
+          </section>
+
+          <section id="skills">
+            <h2>Skills</h2>
+            <div className="skills">
+              <div>Python</div>
+              <div>JavaScript Basics</div>
+              <div>SQL</div>
+              <div>HTML</div>
+              <div>CSS</div>
+              <div>React Basics</div>
+              <div>MySQL</div>
+              <div>VS Code</div>
+              <div>Git</div>
+              <div>Postman</div>
+              <div>Pandas</div>
+              <div>Numpy</div>
+              <div>Matplotlib</div>
+              <div>Scikit-learn</div>
+              <div>Machine Learning Basics</div>
+            </div>
+          </section>
+
+          <section id="internships">
+            <h2>Internships</h2>
+            <ul>
+              <li>Frontend Web Development - Arffy Technology Limited, Tenkasi</li>
+              <li>AI/ML Foundation Internship - Arffy Technology Limited, Tenkasi</li>
+            </ul>
+          </section>
+
+          <section id="certifications">
+            <h2>Certifications</h2>
+            <ul>
+              <li>Frontend Web Development</li>
+              <li>AI/ML Foundation</li>
+              <li>Python Web Packages Course Development and Training (CDOT - Nagercoil)</li>
+              <li>Hands-on Training Workshop in Computer Hardware (CSC Computer Education - Chennai)</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>Interactive Contact</h2>
+            <button onClick={() => setShowContact(!showContact)}>
+              {showContact ? "Hide Contact Info" : "Show Contact Info"}
+            </button>
+            {showContact && (
+              <p style={{marginTop: "10px"}}>
+                📞 95438 77257 | ✉️ ajaypadhu4@gmail.com | 📍 Tenkasi
+              </p>
+            )}
+          </section>
+
+          <footer>
+            <p>© 2026 Manoj S | Portfolio</p>
+          </footer>
+        </div>
+      );
+    };
+
+    ReactDOM.render(<App />, document.getElementById("root"));
+  </script>
+</body>
+</html>
